@@ -1,5 +1,7 @@
 # Two Masses over a Frictionless Corner
 
+*Group 4 - hojungod: 김호준, 홍진우, 최부겸*
+
 Physics simulation based on:
 > C. Rasinariu and A. Gangopadhyaya, *"The motion of two identical masses connected by an ideal string symmetrically placed over a corner,"* Am. J. Phys. **84**, 836–840 (2016). https://doi.org/10.1119/1.4962226
 
